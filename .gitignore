@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+dataset/
+logs_train/
+result/
+dataloader_test.py
+read_data.ipynb
+tensorboard_test.py
